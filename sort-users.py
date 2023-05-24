@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 PATH = 'CONTRIBUTORS.md'
 
 def get_contents(path):
